@@ -10,3 +10,5 @@ certifi==2018.4.16
 idna==2.7
 chardet==3.0.4
 pyyaml==5.3
+lxml==4.6.2
+pillow==8.1.0
